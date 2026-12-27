@@ -1,0 +1,8 @@
+*.tar.gz
+.env
+Thumbs.db
+.pytest_cache/
+out/
+.ruff_cache/
+__pycache__/
+.idea/
