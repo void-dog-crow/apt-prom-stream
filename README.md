@@ -1,0 +1,1 @@
+Streams an apt upgradable or invoice-job package list file in constant memory and emits Prometheus gauge metrics.
